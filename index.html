@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sivaprakash Raman</title>
+    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <script src="https://kit.fontawesome.com/bdd89edb33.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css?family=Lato:100,300,400,700,900"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <script>
+      document.getElementsByClassName('show_cards')[0].style.display='none';
+      function showExperiences () {
+        var card1 = document.getElementById("card_back--1");
+        card1.className += " animation-three-cards";
+        var card2 = document.getElementById("card_back--2");
+        card2.className += " animation-three-cards";
+        var card3 = document.getElementById("card_back--3");
+        card3.className += " animation-three-cards";
+        document.getElementsByClassName('show_cards')[0].style.display='block';
+        document.getElementsByClassName('show_experiences')[0].style.display='none';
+        
+      }
+      function showCards () {
+        const card1 = document.getElementById('card_back--1');
+        card1.classList.remove("animation-three-cards");
+        var card2 = document.getElementById("card_back--2");
+        card2.classList.remove("animation-three-cards");
+        var card3 = document.getElementById("card_back--3");
+        card3.classList.remove("animation-three-cards");
+        document.getElementsByClassName('show_experiences')[0].style.display='block';
+        document.getElementsByClassName('show_cards')[0].style.display='none';
+      }
+    </script>
+    <div class="header">
+
+       <div style="height:20px">
+       <div id="landing_page">
+        <!--Cards-->
+            <div class="row" id="card_div">
+                <div class="col-1-of-3">
+                  <div class="card">
+                      <div class="card__side card__side--front-1">
+                      <div class="card__title card__title--1">
+                          <i class="fas fa-paper-plane"></i>
+                          <h4 class="card__heading">FRONT END</h4>
+                      </div>
+          
+                      <div class="card__details">
+                          <ul>
+                          <li>HTML</li>
+                          <li>CSS / Scss </li>
+                          <li>JAVASCRIPT</li>
+                          <li>jQuery</li>
+                          <li>REACT / Redux</li>
+                          <li>ANGULAR</li>
+                          
+                          </ul>
+                      </div>
+                      </div>
+                      <div class="card__side card__side--back card__side--back-1" id="card_back--1">
+                        <div class="card__details margin_top">
+                          <ul>
+                          <li>During my time at <b class="font_bold">Greatinnovus</b>, I contributed to the <b class="font_bold">Inventory Management</b> product for OneviewCommerce</li>
+
+                          <li ><a class="color_white" href="https://www.oneviewcommerce.com/" target="_blank">Oneview Commerce (USA) <i class="fas fa-globe"></i></a></li>
+                          
+                          </ul>
+                        </div>
+                      </div>
+                  </div>
+                </div>
+                <div class="col-1-of-3">
+                        <div class="card">
+                          <div class="card__side card__side--front-2">
+                            <div class="card__title card__title--2">
+                              <i class="fas fa-plane"></i>
+                              <h4 class="card__heading">BACK END</h4>
+                            </div>
+              
+                            <div class="card__details">
+                              <ul>
+                                <li>NODE JS</li>
+                              </ul>
+                            </div>
+                          </div>
+                          <div class="card__side card__side--back card__side--back-2" id="card_back--2">
+                            <div class="card__details margin_top">
+                              <ul>
+                              <li>During my time at <b class="font_bold">SMI</b>, I contributed to the <b class="font_bold">Health Care</b> product for <b class="font_bold">GHx</b></li>
+    
+                              <li ><a class="color_white" href="https://www.ghx.com/" target="_blank">GHx (USA) <i class="fas fa-globe"></i></a></li>
+							
+                              <li>During my time at <b class="font_bold">Photon</b>, I contributed to the <b class="font_bold">SDSA</b> product for <b class="font_bold">Samsung</b></li>
+    
+                              <li ><a class="color_white" href="https://www.samsung.com/us/" target="_blank">Samsung (USA) <i class="fas fa-globe"></i></a></li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                <div class="col-1-of-3">
+                        <div class="card">
+                          <div class="card__side card__side--front-3">
+                            <div class="card__title card__title--3">
+                              <i class="fas fa-rocket"></i>
+                              <h4 class="card__heading">DATA BASE</h4>
+                            </div>
+              
+                            <div class="card__details">
+                              <ul>
+                                <li>MONGO DB</li>
+                                <li>MY SQL</li>
+                                <li>PostgreSQL</li>
+                              </ul>
+                            </div>
+                          </div>
+                          <div class="card__side card__side--back card__side--back-3" id="card_back--3">
+                            <div class="card__details margin_top">
+                              <ul>
+							  <li>During my time at <b class="font_bold">Aspire Systems</b>, I contributed to the <b class="font_bold">Business Analytics</b> product for <b class="font_bold">Aspire Systems</b></li>
+                              <li ><a class="color_white" href="https://www.aspiresys.com/" target="_blank">Aspire Systems<i class="fas fa-globe"></i></a></li>
+
+                              <li>During my time at <b class="font_bold">U.S.T</b>, I contributed to the <b class="font_bold">Periscope</b> product for <b class="font_bold">Applied materials</b></li>
+    
+                              <li ><a class="color_white" href="https://www.appliedmaterials.com/in/en.html" target="_blank">Applied Materials <i class="fas fa-globe"></i></a></li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+            </div>
+        </div>
+        
+        <!--Waves Container-->
+        <div style="background: #395cb6;">
+            <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+                <defs>
+                    <path id="gentle-wave"
+                        d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+                </defs>
+                <g class="parallax">
+                    <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(255,255,255,0.7" />
+                    <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(255,255,255,0.5)" />
+                    <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(255,255,255,0.3)" />
+                    <use xlink:href="#gentle-wave" x="48" y="7" fill="#fff" />
+                </g>
+            </svg>
+        </div>
+        <!--Waves end-->
+
+    </div>
+    <!--Header ends-->
+
+    <!--Content starts-->
+    <div class="content">
+        <p>Sivaprakash Raman | 8.5 Years Experienced </p>
+        <p> Contact me via <a href="mailto:sivaprakash441@gmail.com">sivaprakash441@gmail.com</a> <span class="center_bar">| </span><a href="https://github.com/sherksiva" style="text-decoration: underline;"> Github</a> <span class="center_bar">| </span> <a href="https://codepen.io/sherksiva" style="text-decoration: underline;">CodePen</a><span class="center_bar">| </span> <a href="https://codesandbox.io/u/sivaprakash441" style="text-decoration: underline;">CodeSandBox</a></p>
+    </div>
+    <div class="content_file content flex">
+      <a href="./Sivaprakash_MERN_MEAN_8+Years_Experience.pdf" download>
+        Download Resume
+      </a>
+      <a style="text-decoration: underline;margin-left: 10px;color: -webkit-link;cursor: pointer;" class="toggle show_experiences" onclick="showExperiences()">Show Experiences</a>
+
+      <a style="text-decoration: underline;margin-left: 10px;color: -webkit-link;cursor: pointer;" class="toggle show_cards" style="display:none;" onclick="showCards()">Show Cards</a>
+      <a style="text-decoration: underline;margin-left: 10px;color: -webkit-link;cursor: pointer;" href="https://projects-demo-site.vercel.app/">Demo Projects</a>
+    </div>
+
+    <div class="content_file content awards" style="font-size:15px;color: #ff0fa9;">
+      
+        <span>Got a best employee of the year award @ 2018 </span> <br />
+        <span>Got a 60% hike while work in Photon </span>
+      
+    </div>
+    <div style="text-align: center;">
+      <p class="moving_text" style="color:red">***For worked product/project details touch Each cards***</p>
+    </div>
+	
+    <div id="target">
+      <button class="toggle">close</button>
+    </div>
+    <!--Content ends-->
+</body>
+
+</html>
